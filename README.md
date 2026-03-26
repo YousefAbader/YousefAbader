@@ -57,7 +57,7 @@ I am particularly interested in roles and projects related to:
 ## Connect With Me
 
 - **Email:** yousefabader3@gmail.com
-- **LinkedIn:** linkedin.com/in/yousefabader
+- **LinkedIn:** [linkedin.com/in/yousefabader](https://www.linkedin.com/in/yousefabader/)
 
 ## Thanks for Visiting
 
